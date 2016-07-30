@@ -3,11 +3,10 @@
 ~~~ .javascript
 // RSM: range slider multiple
 function RSM(target, event, vertical) {
-    var instances = [];
     for (var i = 0, len = target.length; i < len; ++i) {
-        instances[i] = RS(target[i], event, vertical);
+        RS(target[i], event, vertical);
     }
-    return instances;
+    return target;
 }
 ~~~
 
